@@ -21,11 +21,11 @@
     "src": "src/Resources/assets/fonts/icomoon.woff"
   },
   "src/Resources/assets/images/favicon.ico": {
-    "file": "assets/favicon-a99d4e55.ico",
+    "file": "assets/favicon-033e9ea6.ico",
     "src": "src/Resources/assets/images/favicon.ico"
   },
   "src/Resources/assets/images/krayin-logo.svg": {
-    "file": "assets/krayin-logo-4636add7.svg",
+    "file": "assets/krayin-logo-a72584ae.svg",
     "src": "src/Resources/assets/images/krayin-logo.svg"
   },
   "src/Resources/assets/images/spinner.svg": {
@@ -33,7 +33,7 @@
     "src": "src/Resources/assets/images/spinner.svg"
   },
   "src/Resources/assets/js/app.js": {
-    "file": "assets/app-aec2df31.js",
+    "file": "assets/app-f27d16e9.js",
     "isEntry": true,
     "src": "src/Resources/assets/js/app.js"
   }

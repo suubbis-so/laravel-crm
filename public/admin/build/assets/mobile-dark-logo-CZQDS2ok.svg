@@ -1,0 +1,12 @@
+<svg width="41" height="40" viewBox="0 0 41 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Diamond pattern icon only (mobile dark) -->
+  <!-- Top diamond -->
+  <rect x="16" y="2" width="9" height="9" rx="1.5" transform="rotate(45 20.5 6.5)" fill="#8B7FF5"/>
+  <!-- Middle row diamonds -->
+  <rect x="7.5" y="10.5" width="9" height="9" rx="1.5" transform="rotate(45 12 15)" fill="#9D93F8"/>
+  <rect x="24.5" y="10.5" width="9" height="9" rx="1.5" transform="rotate(45 29 15)" fill="#8B7FF5"/>
+  <!-- Bottom row diamonds -->
+  <rect x="-1" y="19" width="9" height="9" rx="1.5" transform="rotate(45 3.5 23.5)" fill="#ADA5FA"/>
+  <rect x="16" y="19" width="9" height="9" rx="1.5" transform="rotate(45 20.5 23.5)" fill="#8B7FF5"/>
+  <rect x="33" y="19" width="9" height="9" rx="1.5" transform="rotate(45 37.5 23.5)" fill="#7C6DF0"/>
+</svg>

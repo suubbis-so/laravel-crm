@@ -1,0 +1,14 @@
+<svg width="160" height="50" viewBox="0 0 160 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Diamond pattern icon -->
+  <!-- Top diamond -->
+  <rect x="22.5" y="2" width="9" height="9" rx="1.5" transform="rotate(45 27 6.5)" fill="#8B7FF5"/>
+  <!-- Middle row diamonds -->
+  <rect x="14" y="10.5" width="9" height="9" rx="1.5" transform="rotate(45 18.5 15)" fill="#9D93F8"/>
+  <rect x="31" y="10.5" width="9" height="9" rx="1.5" transform="rotate(45 35.5 15)" fill="#8B7FF5"/>
+  <!-- Bottom row diamonds -->
+  <rect x="5.5" y="19" width="9" height="9" rx="1.5" transform="rotate(45 10 23.5)" fill="#ADA5FA"/>
+  <rect x="22.5" y="19" width="9" height="9" rx="1.5" transform="rotate(45 27 23.5)" fill="#8B7FF5"/>
+  <rect x="39.5" y="19" width="9" height="9" rx="1.5" transform="rotate(45 44 23.5)" fill="#7C6DF0"/>
+  <!-- TheChain text -->
+  <text x="6" y="44" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">TheChain</text>
+</svg>
